@@ -1,0 +1,48 @@
+Django-EC2-Deployment/README.md
+# Django Application Deployment on AWS EC2
+
+## Project Overview
+Deploy a Python Django Web Application on an AWS EC2 Linux instance.
+
+## Technologies Used
+- Python
+- Django
+- AWS EC2
+- Linux
+- Nginx
+- Gunicorn
+- Git and GitHub
+- MySQL / SQLite
+
+## Architecture
+User Browser -> AWS EC2 -> Nginx -> Gunicorn -> Django -> Database
+
+## Deployment Steps
+1. Launch AWS EC2 instance.
+2. Configure Security Group.
+3. Connect using SSH.
+4. Install Python, Git and Nginx.
+5. Clone Django project.
+6. Create Python virtual environment.
+7. Install requirements.
+8. Run database migrations.
+9. Collect static files.
+10. Configure Gunicorn and Nginx.
+
+## Security
+- SSH Port 22
+- HTTP Port 80
+- HTTPS Port 443
+- Restrict SSH access to trusted IP addresses.
+
+## Learning Outcomes
+- AWS EC2 deployment
+- Linux administration
+- Django deployment
+- Nginx and Gunicorn
+- Database migration
+
+## Author
+Mousumi Routray
+
+GitHub: https://github.com/MousumiRo-93
